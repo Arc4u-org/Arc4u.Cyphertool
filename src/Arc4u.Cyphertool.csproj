@@ -6,7 +6,7 @@
     <ToolCommandName>arc4u.cyphertool</ToolCommandName>
     <PackageOutputPath>./nupkg</PackageOutputPath>
     <!-- The CLI (tool package) version. -->
-    <Version>2.0.0</Version>
+    <Version>2.0.1</Version>
   </PropertyGroup>
 
   <!-- Native AOT: 'dotnet publish -r <rid>' produces a trimmed, self-contained native executable. -->
