@@ -6,7 +6,7 @@ Let you encrypt a text or a file using a certificate, a pfx file or pem files.
 The certificate can have an RSA or an EC key.
 
 With a certificate in the certificate store or keychain.
-arc4u.cyphertool encrypt with certificate-store "certifcate friendly name" text "clear text"
+arc4u.cyphertool encrypt with certificate-store "certificate subject name" text "clear text"
 
 As the text to encrypt can contain a $0 by example, you have to use the single quote to specify the text to encrypt.
 Otherwise the $0 will be the end of the text to encrypt.
@@ -27,12 +27,12 @@ With a pem file (.pem, .crt or .cer).
     Only the public certificate is needed to encrypt.
 
 With a certificate from the store or the keychain.
-    The search is only based on the friendly name.
+    The search is based on the subject name: the first certificate whose subject contains the name is used.
 
     -n | --store-name     : The name of the folder where the certificate is stored in a Keychain or Certificate Store.
     -l | --store-location : The location where the certificate is stored in a Keychain or Certificate Store.
                             Like on Windows: CurrentUser or LocalMachine.
-                            Default is CurrentUser!
+                            Default is LocalMachine!
 
 text or file sub-command:
 - text => The text to encrypt.

@@ -27,7 +27,7 @@ namespace Arc4u.Cyphertool
         /// <summary>
         /// Load a certificate from a pfx file, from pem files or from the certificate store (keychain).
         /// The source is chosen from the file extension: .pfx or .p12 is a pfx file, .pem, .crt or .cer is a pem certificate,
-        /// anything else is the friendly name of a certificate in the store.
+        /// anything else is the subject name of a certificate in the store.
         /// </summary>
         /// <param name="privKeyIsExportable">Load the private key of a pfx file as exportable. Needed to extract the key, and to decrypt with an EC certificate on Windows.</param>
         /// <param name="key">The pem private key file of a pem certificate. Without it, only the public key is loaded (enough to encrypt).</param>

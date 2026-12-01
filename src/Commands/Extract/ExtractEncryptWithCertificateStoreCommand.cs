@@ -35,11 +35,11 @@ internal class ExtractEncryptWithCertificateStoreCommand
         cmd.HelpOption();
 
         // Argument
-        var certifcateToEncrypt = cmd.Argument<string>("certificate", "The friendly name of the certificate");
+        var certifcateToEncrypt = cmd.Argument<string>("certificate", "The subject name of the certificate");
 
         // Options
         var nameOption = cmd.Option("-n | --storename", "The name of the folder where the certificate is stored in a Keychain or Certificate Store.", CommandOptionType.SingleValue);
-        var locationOption = cmd.Option("-l | --storelocation", "The location where the certificate is stored in a Keychain or Certificate Store. Like on Windows: CurrentUser or LocalMachine. Default is CurrentUser!", CommandOptionType.SingleValue);
+        var locationOption = cmd.Option("-l | --storelocation", "The location where the certificate is stored in a Keychain or Certificate Store. Like on Windows: CurrentUser or LocalMachine. Default is LocalMachine!", CommandOptionType.SingleValue);
 
 
         // Display id the certificate exist!

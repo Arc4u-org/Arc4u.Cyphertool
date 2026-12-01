@@ -14,13 +14,13 @@ The root certificate:
     -ca  | --certificate-authority => The root certificate, with its private key:
                                       - a pfx file (.pfx or .p12),
                                       - a pem file (.pem, .crt or .cer) with its private key given by -k,
-                                      - the friendly name of a certificate in the store or keychain.
+                                      - the subject name of a certificate in the store or keychain.
     -cap | --ca-password           => The password of the root pfx file or of its encrypted pem private key.
                                       If not given, a prompt will ask the password.
     -k   | --key                   => The pem private key file of the root pem certificate.
     -n   | --storename             => The name of the folder where the certificate is stored in a Keychain or Certificate Store.
     -l   | --storelocation         => The location where the certificate is stored in a Keychain or Certificate Store.
-                                      Like on Windows: CurrentUser or LocalMachine. Default is CurrentUser!
+                                      Like on Windows: CurrentUser or LocalMachine. Default is LocalMachine!
 
 The new certificate:
     -p   | --password                 => The password protecting the pfx file and the private key.

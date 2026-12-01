@@ -32,11 +32,11 @@ internal class CreateCertificateCommand
         var subject = cmd.Argument<string>("subject", "The subject of the certificate, like \"CN=My Certificate, O=Company\".");
 
         // The root certificate signing the new one.
-        var caOption = cmd.Option("-ca | --certificate-authority", "The root certificate: a pfx file, a pem file (with -k) or the friendly name of a certificate in the store or keychain.", CommandOptionType.SingleValue);
+        var caOption = cmd.Option("-ca | --certificate-authority", "The root certificate: a pfx file, a pem file (with -k) or the subject name of a certificate in the store or keychain.", CommandOptionType.SingleValue);
         var caPasswordOption = cmd.Option("-cap | --ca-password", "The password of the root pfx file or of its encrypted pem private key.", CommandOptionType.SingleValue);
         var caKeyOption = cmd.Option("-k | --key", "The pem private key file of the root pem certificate.", CommandOptionType.SingleValue);
         var storeNameOption = cmd.Option("-n | --storename", "The name of the folder where the root certificate is stored in a Keychain or Certificate Store.", CommandOptionType.SingleValue);
-        var storeLocationOption = cmd.Option("-l | --storelocation", "The location where the root certificate is stored in a Keychain or Certificate Store. Like on Windows: CurrentUser or LocalMachine. Default is CurrentUser!", CommandOptionType.SingleValue);
+        var storeLocationOption = cmd.Option("-l | --storelocation", "The location where the root certificate is stored in a Keychain or Certificate Store. Like on Windows: CurrentUser or LocalMachine. Default is LocalMachine!", CommandOptionType.SingleValue);
 
         // The new certificate.
         var passwordOption = cmd.Option("-p | --password", "The password protecting the pfx file and the private key.", CommandOptionType.SingleValue);

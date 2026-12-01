@@ -2,7 +2,7 @@
 |       Arc4u Cyphertool.        |
 ----------------------------------
 
-Decrypt with a certificate in the certificate store or the keychain searching based on the friendly name to find the certificate in the store.
+Decrypt with a certificate in the certificate store or the keychain searching the certificate in the store based on its subject name.
 
 
                                                                     / text "clear text" \
@@ -18,7 +18,7 @@ Two optional parameters can be used to specify the store name and the store loca
 
     -l | --storelocation => The location where the certificate is stored in a Keychain or Certificate Store.
                             Like on Windows: CurrentUser or LocalMachine.
-                            Default is CurrentUser!
+                            Default is LocalMachine!
 
 With an EC certificate on Windows, the private key must have been imported as exportable:
 the key agreement needed to decrypt is done on a copy of the key.

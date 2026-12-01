@@ -131,7 +131,7 @@ namespace Arc4u.Cyphertool.Resources {
         ///Let you decrypt a text or a file using a certificate or a pfx file.
         ///
         ///With a certificate in the certificate store or keychain.
-        ///arc4u.cyphertool decrypt with certificate-store &quot;certifcate friendly name&quot; text &quot;clear text&quot;
+        ///arc4u.cyphertool decrypt with certificate-store &quot;certificate subject name&quot; text &quot;clear text&quot;
         ///
         ///
         ///
@@ -171,7 +171,7 @@ namespace Arc4u.Cyphertool.Resources {
         ///|       Arc4u Cyphertool.        |
         ///----------------------------------
         ///
-        ///Decrypt with a certificate in the certificate store or the keychain searching based on the friendly name to find the certificate in the store.
+        ///Decrypt with a certificate in the certificate store or the keychain searching the certificate in the store based on its subject name.
         ///
         ///
         ///                                                                    / text &quot;clear text&quot; \
@@ -232,7 +232,7 @@ namespace Arc4u.Cyphertool.Resources {
         ///Let you encrypt a text or a file using a certificate or a pfx file.
         ///
         ///With a certificate in the certificate store or keychain.
-        ///arc4u.cyphertool encrypt with certificate-store &quot;certifcate friendly name&quot; text &quot;clear text&quot;
+        ///arc4u.cyphertool encrypt with certificate-store &quot;certificate subject name&quot; text &quot;clear text&quot;
         ///
         ///
         ///
@@ -272,7 +272,7 @@ namespace Arc4u.Cyphertool.Resources {
         ///|       Arc4u Cyphertool.        |
         ///----------------------------------
         ///
-        ///Encrypt with a certificate in the certificate store or the keychain searching based on the friendly name to find the certificate in the store.
+        ///Encrypt with a certificate in the certificate store or the keychain searching the certificate in the store based on its subject name.
         ///
         ///
         ///                                                                    / text &quot;clear text&quot; \

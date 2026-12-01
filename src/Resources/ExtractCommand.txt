@@ -26,12 +26,12 @@ Extract command:
 
 Encryption part:
 - With a certificate from the store or the keychain.
-    The search is only based on the friendly name.
+    The search is based on the subject name: the first certificate whose subject contains the name is used.
 
     -n | --store-name     : The name of the folder where the certificate is stored in a Keychain or Certificate Store.
     -l | --store-location : The location where the certificate is stored in a Keychain or Certificate Store.
                             Like on Windows: CurrentUser or LocalMachine.
-                            Default is CurrentUser!
+                            Default is LocalMachine!
 
 - With a pfx file:
     -p | --password => The password to use for the file pfx certificate
